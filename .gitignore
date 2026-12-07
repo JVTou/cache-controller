@@ -1,0 +1,29 @@
+# Vivado generated build, simulation, and cache directories
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.gen/
+*.srcs/utils_1/
+.Xil/
+
+# Vivado logs, journals, waveforms, and temp files
+*.jou
+*.log
+*.str
+*.wdb
+*.pb
+*.dmp
+*.dcp
+*.bit
+*.ltx
+vivado*.backup.*
+webtalk*
+usage_statistics_webtalk.*
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
